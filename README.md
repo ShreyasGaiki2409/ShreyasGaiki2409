@@ -14,8 +14,13 @@
 | Repository | What it does | Built with | Tests |
 |---|---|---|---|
 | [battery-thermal-control](https://github.com/ShreyasGaiki2409/battery-thermal-control) | Battery cooling model from a team project, and its pump control logic rewritten in C | Simulink, Simscape, C | 18 checks |
-| [job-radar](https://github.com/ShreyasGaiki2409/job-radar) | Collects job ads, removes duplicates, and ranks what fits | Python | 23 tests |
+| [job-radar](https://github.com/ShreyasGaiki2409/job-radar) | Collects job ads, removes duplicates, and ranks what fits | Python | 25 tests |
 | [seven-segment-display](https://github.com/ShreyasGaiki2409/seven-segment-display) | Turns text into MAX7219 segment patterns. Not yet tested on hardware | C, Arduino | 21 checks |
+
+## Open source
+
+- **[cantools](https://github.com/cantools/cantools)** (Python tools for CAN databases): [pull request 999](https://github.com/cantools/cantools/pull/999) gives a clear error for a mistyped signal value. Open, waiting for review.
+- **[job-radar](https://github.com/ShreyasGaiki2409/job-radar)** welcomes contributions. The [open issues](https://github.com/ShreyasGaiki2409/job-radar/issues) are small and explained.
 
 ## Work: KPIT Technologies, Pune (04/2022 – 01/2025)
 

@@ -257,7 +257,7 @@ def build(name):
     s.panel(6, LX, y, LW, lh[2], "Software projects")
     y += 8
     t(36, y + 62, "job-radar", 19, b=True, mono=True, mw=160)
-    t(656, y + 62, "Python. 23 tests pass.", 17, a="end", mw=300)
+    t(656, y + 62, "Python. 25 tests pass.", 17, a="end", mw=300)
     x = 36
     boxes = [("Collect", 92), ("De-duplicate", 130), ("Check", 84), ("Score 0\u2013100", 130), ("Excel", 80)]
     for i, (n, w) in enumerate(boxes):

@@ -298,7 +298,7 @@
 <text x="40" y="1113" font-size="17" fill="#3fb99a" font-weight="700" class="m" text-anchor="middle">6</text>
 <text x="72" y="1113" font-size="18" fill="#e6edf3" font-weight="700">Software projects</text>
 <text x="36" y="1160" font-size="19" fill="#e6edf3" font-weight="700" class="m">job-radar</text>
-<text x="656" y="1160" font-size="17" fill="#e6edf3" text-anchor="end">Python. 23 tests pass.</text>
+<text x="656" y="1160" font-size="17" fill="#e6edf3" text-anchor="end">Python. 25 tests pass.</text>
 <rect x="36" y="1174" width="92" height="40" fill="#17324d" stroke="#62acf5" stroke-width="1.5"/>
 <text x="82" y="1200" font-size="17" fill="#e6edf3" text-anchor="middle">Collect</text>
 <path d="M128 1194L146 1194" fill="none" stroke="#a3aebb" stroke-width="2"/>
