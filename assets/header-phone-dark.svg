@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 430" width="420" height="430" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>Profile</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="428" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#1a222c" stroke="#48525e" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#e6edf3" font-weight="700">Profile</text>
+<text x="406" y="25" font-size="14" fill="#a3aebb" class="m" text-anchor="end">Chemnitz, Germany</text>
+<text x="16" y="84" font-size="36" fill="#e6edf3" font-weight="700">Shreyas Gaiki</text>
+<text x="16" y="114" font-size="19" fill="#e6edf3" font-weight="700">M.Sc. Embedded Systems, TU Chemnitz</text>
+<text x="16" y="140" font-size="17" fill="#a3aebb">Before: automotive engineer at KPIT</text>
+<rect x="16" y="158" width="388" height="96" fill="#122436" stroke="#62acf5" stroke-width="1.5"/>
+<text x="30" y="182" font-size="17" fill="#62acf5" font-weight="700">Looking for</text>
+<text x="30" y="209" font-size="16" fill="#a3aebb" class="m">Now</text>
+<text x="80" y="209" font-size="18" fill="#e6edf3" font-weight="700">Werkstudent / HiWi, embedded</text>
+<text x="30" y="238" font-size="16" fill="#a3aebb" class="m">2027</text>
+<text x="80" y="238" font-size="18" fill="#e6edf3" font-weight="700">Mandatory internship</text>
+<rect x="1" y="270" width="209" height="80" fill="none" stroke="#48525e" stroke-width="1.5"/>
+<text x="15" y="304" font-size="19" fill="#62acf5" font-weight="700" class="m">close to 3 years</text>
+<text x="15" y="330" font-size="16" fill="#e6edf3">at KPIT, Pune</text>
+<rect x="210" y="270" width="209" height="80" fill="none" stroke="#48525e" stroke-width="1.5"/>
+<text x="224" y="304" font-size="19" fill="#62acf5" font-weight="700" class="m">43</text>
+<text x="224" y="330" font-size="16" fill="#e6edf3">VHAL feature sets</text>
+<rect x="1" y="350" width="209" height="80" fill="none" stroke="#48525e" stroke-width="1.5"/>
+<text x="15" y="384" font-size="19" fill="#62acf5" font-weight="700" class="m">up to 14,000</text>
+<text x="15" y="410" font-size="16" fill="#e6edf3">CAN test cases per cycle</text>
+<rect x="210" y="350" width="209" height="80" fill="none" stroke="#48525e" stroke-width="1.5"/>
+<text x="224" y="384" font-size="19" fill="#62acf5" font-weight="700" class="m">9.19 / 10</text>
+<text x="224" y="410" font-size="16" fill="#e6edf3">CGPA, bachelor&#x27;s degree</text></svg>

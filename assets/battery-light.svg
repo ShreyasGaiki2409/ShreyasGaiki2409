@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>battery-thermal-control</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#ffffff" stroke="#8a96a3" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#eef2f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#17202a" font-weight="700">battery-thermal-control</text>
+<text x="406" y="25" font-size="14" fill="#4d5967" class="m" text-anchor="end">Simulink, C</text>
+<path d="M62 84L62 222" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="62" y="241" font-size="14" fill="#4d5967" class="m" text-anchor="middle">285</text>
+<path d="M146.5 84L146.5 222" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="146.5" y="241" font-size="14" fill="#4d5967" class="m" text-anchor="middle">295</text>
+<path d="M231 84L231 222" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="231" y="241" font-size="14" fill="#4d5967" class="m" text-anchor="middle">305</text>
+<path d="M315.5 84L315.5 222" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="315.5" y="241" font-size="14" fill="#4d5967" class="m" text-anchor="middle">315</text>
+<path d="M400 84L400 222" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="400" y="241" font-size="14" fill="#4d5967" class="m" text-anchor="end">325</text>
+<path d="M62 210.5L400 210.5" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="54" y="215.5" font-size="14" fill="#4d5967" class="m" text-anchor="end">0.05</text>
+<path d="M62 164.5L400 164.5" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="54" y="169.5" font-size="14" fill="#4d5967" class="m" text-anchor="end">0.25</text>
+<path d="M62 107L400 107" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="54" y="112" font-size="14" fill="#4d5967" class="m" text-anchor="end">0.50</text>
+<rect x="62" y="84" width="338" height="138" fill="none" stroke="#8a96a3" stroke-width="1.5"/>
+<path d="M62 208L231 208L231 162L315.5 162L315.5 104.5L400 104.5" fill="none" stroke="#9a5b00" stroke-width="3"/>
+<path d="M400 109.5L231 109.5L231 167L146.5 167L146.5 213L62 213" fill="none" stroke="#0b5cad" stroke-width="3" stroke-dasharray="8 4"/>
+<path d="M315.5 127.75L309.5 137.95L321.5 137.95Z" fill="#9a5b00"/>
+<path d="M146.5 195.5L152.5 185.3L140.5 185.3Z" fill="#0b5cad"/>
+<text x="188.75" y="199.5" font-size="14" fill="#4d5967" font-weight="700" class="m" text-anchor="middle">LOW</text>
+<text x="273.25" y="185.5" font-size="14" fill="#4d5967" font-weight="700" class="m" text-anchor="middle">MED</text>
+<text x="357.75" y="128" font-size="14" fill="#4d5967" font-weight="700" class="m" text-anchor="middle">HIGH</text>
+<text x="14" y="64" font-size="15" fill="#17202a" font-weight="700">Pump flow, kg/s</text>
+<path d="M170 59L196 59" fill="none" stroke="#9a5b00" stroke-width="3"/>
+<text x="202" y="64" font-size="15" fill="#17202a">heating</text>
+<path d="M278 59L304 59" fill="none" stroke="#0b5cad" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="310" y="64" font-size="15" fill="#17202a">cooling</text>
+<text x="400" y="262" font-size="14" fill="#4d5967" text-anchor="end">Battery temperature, K</text>
+<path d="M1 276L419 276" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#4d5967">18 checks pass. Team of three; I did the control logic.</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>KPIT: CAN test campaigns</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#ffffff" stroke="#8a96a3" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#eef2f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#17202a" font-weight="700">KPIT: CAN test campaigns</text>
+<text x="406" y="25" font-size="14" fill="#4d5967" class="m" text-anchor="end">CANoe, CAPL</text>
+<text x="14" y="62" font-size="15" fill="#17202a" font-weight="700">Months per cycle of up to 14,000 cases</text>
+<path d="M68 72L68 132" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="68" y="148" font-size="14" fill="#4d5967" class="m" text-anchor="middle">0</text>
+<path d="M123 72L123 132" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="123" y="148" font-size="14" fill="#4d5967" class="m" text-anchor="middle">1</text>
+<path d="M178 72L178 132" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="178" y="148" font-size="14" fill="#4d5967" class="m" text-anchor="middle">2</text>
+<path d="M233 72L233 132" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="233" y="148" font-size="14" fill="#4d5967" class="m" text-anchor="middle">3</text>
+<path d="M288 72L288 132" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="288" y="148" font-size="14" fill="#4d5967" class="m" text-anchor="middle">4</text>
+<rect x="68" y="76" width="165" height="22" fill="#0b5cad"/>
+<rect x="233" y="76" width="55" height="22" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="68" y="106" width="55" height="22" fill="#0b5cad"/>
+<text x="14" y="92" font-size="15" fill="#17202a">Solo</text>
+<text x="14" y="122" font-size="15" fill="#17202a">Team</text>
+<text x="300" y="92" font-size="15" fill="#17202a">3–4 months</text>
+<text x="133" y="122" font-size="15" fill="#17202a">about 1 month</text>
+<path d="M1 160L419 160" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="196" font-size="28" fill="#0b5cad" font-weight="700" class="m">50–80</text>
+<text x="112" y="192" font-size="15" fill="#17202a">test cases a day, on my own</text>
+<path d="M1 212L419 212" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="236" font-size="15" fill="#17202a" font-weight="700">Recurring workflow, 7,000–8,000 cases</text>
+<rect x="14" y="247" width="392" height="16" fill="#dde3e9"/>
+<rect x="14" y="247" width="196" height="16" fill="#0b5cad"/>
+<path d="M1 276L419 276" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#4d5967">Helped automate about half, with AI tools</text></svg>

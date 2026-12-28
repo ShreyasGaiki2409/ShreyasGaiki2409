@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>new-tab-planner</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#1a222c" stroke="#48525e" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#e6edf3" font-weight="700">new-tab-planner</text>
+<text x="406" y="25" font-size="14" fill="#a3aebb" class="m" text-anchor="end">Chrome extension</text>
+<text x="14" y="62" font-size="15" fill="#e6edf3" font-weight="700">A new tab page with today&#x27;s plan and exams</text>
+<rect x="14" y="76" width="392" height="154" fill="#122436" stroke="#48525e" stroke-width="1.5"/>
+<rect x="24" y="86" width="122" height="62" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<text x="34" y="120" font-size="28" fill="#62acf5" font-weight="700" class="m">08:00</text>
+<text x="34" y="139" font-size="14" fill="#a3aebb">Monday</text>
+<rect x="24" y="156" width="122" height="64" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<rect x="34" y="164" width="11" height="11" fill="#62acf5" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="54" y="168" width="78" height="5" fill="#26303b"/>
+<rect x="34" y="182" width="11" height="11" fill="none" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="54" y="186" width="64" height="5" fill="#26303b"/>
+<rect x="34" y="200" width="11" height="11" fill="none" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="54" y="204" width="50" height="5" fill="#26303b"/>
+<rect x="256" y="86" width="140" height="76" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<text x="266" y="106" font-size="14" fill="#e6edf3" font-weight="700">Today</text>
+<text x="266" y="122" font-size="13" fill="#a3aebb" class="m">08:00</text>
+<rect x="316" y="115" width="66" height="5" fill="#26303b"/>
+<text x="266" y="137" font-size="13" fill="#a3aebb" class="m">10:00</text>
+<rect x="316" y="130" width="54" height="5" fill="#26303b"/>
+<text x="266" y="152" font-size="13" fill="#a3aebb" class="m">14:00</text>
+<rect x="316" y="145" width="42" height="5" fill="#26303b"/>
+<rect x="256" y="170" width="140" height="50" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<text x="266" y="191" font-size="14" fill="#e6edf3" font-weight="700">Exam</text>
+<text x="386" y="191" font-size="14" fill="#e3a13a" font-weight="700" text-anchor="end">12 days</text>
+<rect x="266" y="201" width="120" height="7" fill="#26303b"/>
+<rect x="266" y="201" width="84" height="7" fill="#e3a13a"/>
+<text x="201" y="158" font-size="14" fill="#a3aebb" text-anchor="middle">picture</text>
+<text x="14" y="256" font-size="15" fill="#e6edf3">Groups tabs, sorts bookmarks with undo. Sends nothing.</text>
+<path d="M1 276L419 276" fill="none" stroke="#222b35" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#a3aebb">5 tests pass. Reads an .ics calendar file.</text></svg>

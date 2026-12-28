@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>seven-segment-display</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#ffffff" stroke="#8a96a3" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#eef2f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#17202a" font-weight="700">seven-segment-display</text>
+<text x="406" y="25" font-size="14" fill="#4d5967" class="m" text-anchor="end">C, Arduino</text>
+<text x="14" y="62" font-size="15" fill="#17202a" font-weight="700">Turns a reading into MAX7219 display bytes</text>
+<text x="14" y="92" font-size="15" fill="#0b5cad" class="m">seg7_format(&quot;-12.5&quot;, digits, 4)</text>
+<path d="M44 114L76 114" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M80 118L80 149" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M80 157L80 188" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M44 192L76 192" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M40 157L40 188" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M40 118L40 149" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M44 153L76 153" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<rect x="88" y="189" width="6" height="6" fill="#dde3e9"/>
+<text x="62" y="222" font-size="16" fill="#4d5967" class="m" text-anchor="middle">0x01</text>
+<path d="M138 114L170 114" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M138 192L170 192" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M134 157L134 188" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M134 118L134 149" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M138 153L170 153" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M174 118L174 149" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M174 157L174 188" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<rect x="182" y="189" width="6" height="6" fill="#dde3e9"/>
+<text x="156" y="222" font-size="16" fill="#4d5967" class="m" text-anchor="middle">0x30</text>
+<path d="M268 157L268 188" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M228 118L228 149" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M232 114L264 114" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M268 118L268 149" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M232 192L264 192" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M228 157L228 188" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M232 153L264 153" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<rect x="276" y="189" width="6" height="6" fill="#0b5cad"/>
+<text x="250" y="222" font-size="16" fill="#4d5967" class="m" text-anchor="middle">0xED</text>
+<path d="M362 118L362 149" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M322 157L322 188" fill="none" stroke="#dde3e9" stroke-width="6"/>
+<path d="M326 114L358 114" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M362 157L362 188" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M326 192L358 192" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M322 118L322 149" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M326 153L358 153" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<rect x="370" y="189" width="6" height="6" fill="#dde3e9"/>
+<text x="344" y="222" font-size="16" fill="#4d5967" class="m" text-anchor="middle">0x5B</text>
+<text x="14" y="256" font-size="15" fill="#17202a">No floating point, no dynamic memory.</text>
+<path d="M1 276L419 276" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#4d5967">21 checks pass. Not yet tested on hardware.</text></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>cantools: pull request 999</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#1a222c" stroke="#48525e" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#e6edf3" font-weight="700">cantools: pull request 999</text>
+<text x="406" y="25" font-size="14" fill="#a3aebb" class="m" text-anchor="end">Python, CAN</text>
+<text x="14" y="62" font-size="15" fill="#e6edf3" font-weight="700">Clear error for a mistyped CAN signal value</text>
+<text x="14" y="90" font-size="15" fill="#a3aebb" class="m">encode(Enable=&#x27;Enabeld&#x27;)</text>
+<rect x="14" y="104" width="392" height="48" fill="none" stroke="#e3a13a" stroke-width="1.5"/>
+<text x="26" y="124" font-size="14" fill="#e3a13a" font-weight="700">Before</text>
+<text x="26" y="143" font-size="15" fill="#e6edf3" class="m">KeyError, with no signal name</text>
+<path d="M210 152L210 160" fill="none" stroke="#a3aebb" stroke-width="2"/>
+<path d="M210 170L215 161.5L205 161.5Z" fill="#a3aebb"/>
+<rect x="14" y="172" width="392" height="66" fill="#122436" stroke="#62acf5" stroke-width="1.5"/>
+<text x="26" y="192" font-size="14" fill="#62acf5" font-weight="700">After</text>
+<text x="26" y="211" font-size="15" fill="#e6edf3" class="m">EncodeError: Invalid value specified</text>
+<text x="26" y="230" font-size="15" fill="#e6edf3" class="m">for signal &quot;Enable&quot;: &quot;Enabeld&quot;</text>
+<text x="14" y="262" font-size="15" fill="#e6edf3">Fix and a new test, sent to the cantools project.</text>
+<path d="M1 276L419 276" fill="none" stroke="#222b35" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#e3a13a">Open, waiting for review</text></svg>

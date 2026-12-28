@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>Timeline, to scale</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#ffffff" stroke="#8a96a3" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#eef2f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#17202a" font-weight="700">Timeline, to scale</text>
+<text x="406" y="25" font-size="14" fill="#4d5967" class="m" text-anchor="end">2018–2028</text>
+<path d="M14 37L14 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="17" y="53" font-size="13" fill="#4d5967" class="m">2018</text>
+<path d="M49.6364 37L49.6364 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<path d="M85.2727 37L85.2727 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="88.2727" y="53" font-size="13" fill="#4d5967" class="m">2020</text>
+<path d="M120.909 37L120.909 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<path d="M156.545 37L156.545 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="159.545" y="53" font-size="13" fill="#4d5967" class="m">2022</text>
+<path d="M192.182 37L192.182 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<path d="M227.818 37L227.818 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="230.818" y="53" font-size="13" fill="#4d5967" class="m">2024</text>
+<path d="M263.455 37L263.455 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<path d="M299.091 37L299.091 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="302.091" y="53" font-size="13" fill="#4d5967" class="m">2026</text>
+<path d="M334.727 37L334.727 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<path d="M370.364 37L370.364 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="373.364" y="53" font-size="13" fill="#4d5967" class="m">2028</text>
+<path d="M406 37L406 292" fill="none" stroke="#e1e6eb" stroke-width="1"/>
+<text x="14" y="76" font-size="15" fill="#17202a" font-weight="700" stroke="#ffffff" stroke-width="7" paint-order="stroke">B.E. Electronics and Telecom., Pune</text>
+<rect x="14" y="82" width="178.182" height="13" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="49.6364" y="119" font-size="15" fill="#17202a" font-weight="700" stroke="#ffffff" stroke-width="7" paint-order="stroke">ABU Robocon, electronics co-lead</text>
+<rect x="49.6364" y="125" width="142.545" height="13" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="266.424" y="162" font-size="15" fill="#17202a" font-weight="700" stroke="#ffffff" stroke-width="7" paint-order="stroke" text-anchor="end">KPIT: intern to software engineer</text>
+<rect x="165.455" y="168" width="100.97" height="13" fill="#0b5cad" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="394.121" y="205" font-size="15" fill="#17202a" font-weight="700" stroke="#ffffff" stroke-width="7" paint-order="stroke" text-anchor="end">M.Sc. Embedded Systems, Chemnitz</text>
+<rect x="290.182" y="211" width="103.939" height="13" fill="#0b5cad" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="370.364" y="248" font-size="15" fill="#17202a" font-weight="700" stroke="#ffffff" stroke-width="7" paint-order="stroke" text-anchor="end">Mandatory internship, within 2027</text>
+<rect x="334.727" y="254" width="35.6364" height="13" fill="none" stroke="#9a5b00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="14" y="303" font-size="13.5" fill="#4d5967" stroke="#ffffff" stroke-width="7" paint-order="stroke">Dashed: only the year is given or planned.</text></svg>

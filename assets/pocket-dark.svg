@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>pocket-planner</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#10161e" stroke="#48525e" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#1a222c" stroke="#48525e" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#e6edf3" font-weight="700">pocket-planner</text>
+<text x="406" y="25" font-size="14" fill="#a3aebb" class="m" text-anchor="end">JavaScript</text>
+<text x="14" y="62" font-size="15" fill="#e6edf3" font-weight="700">Phone planner that works offline and syncs later</text>
+<rect x="22" y="84" width="110" height="132" fill="none" stroke="#48525e" stroke-width="1.5"/>
+<text x="77" y="106" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">Phone</text>
+<rect x="38" y="120" width="13" height="13" fill="#62acf5" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="60" y="124" width="54" height="5" fill="#26303b"/>
+<rect x="38" y="142" width="13" height="13" fill="#62acf5" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="60" y="146" width="54" height="5" fill="#26303b"/>
+<rect x="38" y="164" width="13" height="13" fill="none" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="60" y="168" width="54" height="5" fill="#26303b"/>
+<text x="77" y="206" font-size="14" fill="#a3aebb" text-anchor="middle">full copy</text>
+<rect x="288" y="84" width="110" height="132" fill="none" stroke="#48525e" stroke-width="1.5"/>
+<text x="343" y="106" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">Laptop</text>
+<rect x="304" y="120" width="13" height="13" fill="#62acf5" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="326" y="124" width="54" height="5" fill="#26303b"/>
+<rect x="304" y="142" width="13" height="13" fill="none" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="326" y="146" width="54" height="5" fill="#26303b"/>
+<rect x="304" y="164" width="13" height="13" fill="#62acf5" stroke="#62acf5" stroke-width="1.5"/>
+<rect x="326" y="168" width="54" height="5" fill="#26303b"/>
+<text x="343" y="206" font-size="14" fill="#a3aebb" text-anchor="middle">full copy</text>
+<rect x="172" y="122" width="76" height="56" fill="#17324d" stroke="#62acf5" stroke-width="1.5"/>
+<text x="210" y="155.25" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">Hub</text>
+<path d="M137 138L167 138" fill="none" stroke="#3fb99a" stroke-width="2"/>
+<path d="M170 138L161.5 143L161.5 133Z" fill="#3fb99a"/>
+<path d="M253 138L283 138" fill="none" stroke="#3fb99a" stroke-width="2"/>
+<path d="M286 138L277.5 143L277.5 133Z" fill="#3fb99a"/>
+<path d="M137 162L167 162" fill="none" stroke="#3fb99a" stroke-width="2"/>
+<path d="M134 162L142.5 157L142.5 167Z" fill="#3fb99a"/>
+<path d="M253 162L283 162" fill="none" stroke="#3fb99a" stroke-width="2"/>
+<path d="M250 162L258.5 157L258.5 167Z" fill="#3fb99a"/>
+<text x="14" y="244" font-size="15" fill="#e6edf3">Only changes travel. The later edit wins, per field.</text>
+<text x="14" y="266" font-size="15" fill="#e6edf3">Habits, goals, journal, focus timer. No libraries.</text>
+<path d="M1 276L419 276" fill="none" stroke="#222b35" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#a3aebb">Tests: two devices, offline edits, conflicts</text></svg>

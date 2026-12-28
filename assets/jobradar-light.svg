@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>job-radar</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#ffffff" stroke="#8a96a3" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#eef2f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#17202a" font-weight="700">job-radar</text>
+<text x="406" y="25" font-size="14" fill="#4d5967" class="m" text-anchor="end">Python</text>
+<text x="14" y="62" font-size="15" fill="#17202a" font-weight="700">Finds, checks and ranks job ads. Demo run:</text>
+<rect x="14" y="76" width="78" height="50" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="53" y="96" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">Collect</text>
+<text x="53" y="116" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="middle">7</text>
+<path d="M92 101L108 101" fill="none" stroke="#4d5967" stroke-width="2"/>
+<path d="M117 101L108.5 106L108.5 96Z" fill="#4d5967"/>
+<rect x="118.6" y="76" width="74" height="50" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="155.6" y="96" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">Unique</text>
+<text x="155.6" y="116" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="middle">5</text>
+<path d="M192.6 101L208.6 101" fill="none" stroke="#4d5967" stroke-width="2"/>
+<path d="M217.6 101L209.1 106L209.1 96Z" fill="#4d5967"/>
+<rect x="219.2" y="76" width="70" height="50" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="254.2" y="96" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">Check</text>
+<text x="254.2" y="116" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="middle">5</text>
+<path d="M289.2 101L305.2 101" fill="none" stroke="#4d5967" stroke-width="2"/>
+<path d="M314.2 101L305.7 106L305.7 96Z" fill="#4d5967"/>
+<rect x="315.8" y="76" width="90" height="50" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="360.8" y="96" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">Rank</text>
+<text x="360.8" y="116" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="middle">0–100</text>
+<rect x="14" y="144" width="130" height="18" fill="#dde3e9"/>
+<rect x="14" y="144" width="130" height="18" fill="#0b5cad"/>
+<text x="180" y="158" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="end">100</text>
+<text x="192" y="158" font-size="15" fill="#17202a">Embedded Software</text>
+<rect x="14" y="171" width="130" height="18" fill="#dde3e9"/>
+<rect x="14" y="171" width="83.2" height="18" fill="#0b5cad"/>
+<text x="180" y="185" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="end">64</text>
+<text x="192" y="185" font-size="15" fill="#17202a">Test Automation</text>
+<rect x="14" y="198" width="130" height="18" fill="#dde3e9"/>
+<rect x="14" y="198" width="46.8" height="18" fill="#0b5cad"/>
+<text x="180" y="212" font-size="15" fill="#0b5cad" font-weight="700" class="m" text-anchor="end">36</text>
+<text x="192" y="212" font-size="15" fill="#17202a">Firmware (needs German)</text>
+<text x="14" y="248" font-size="15" fill="#17202a">Reads 6 job sources. Two more ads scored 0:</text>
+<text x="14" y="267" font-size="15" fill="#17202a">wrong level, or a finished degree needed.</text>
+<path d="M1 276L419 276" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#4d5967">25 tests pass. Open for contributions.</text></svg>

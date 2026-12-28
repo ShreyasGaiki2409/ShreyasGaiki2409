@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312" width="420" height="312" role="img" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>KPIT: work by layer</title><style>.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style><rect x="1" y="1" width="418" height="310" fill="#ffffff" stroke="#8a96a3" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="36" fill="#eef2f5" stroke="#8a96a3" stroke-width="1.5"/>
+<text x="14" y="25" font-size="17" fill="#17202a" font-weight="700">KPIT: work by layer</text>
+<text x="406" y="25" font-size="14" fill="#4d5967" class="m" text-anchor="end">2022–2025</text>
+<rect x="14" y="50" width="140" height="32" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="84" y="71" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">AOSP middleware</text>
+<text x="166" y="71" font-size="15" fill="#17202a">4–5 sequences, C, C++, Java</text>
+<path d="M84 82L84 92" fill="none" stroke="#4d5967" stroke-width="2"/>
+<rect x="14" y="92" width="140" height="32" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="84" y="113" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">VHAL</text>
+<text x="166" y="113" font-size="15" fill="#17202a">43 feature sets, from design to test</text>
+<path d="M84 124L84 134" fill="none" stroke="#4d5967" stroke-width="2"/>
+<rect x="14" y="134" width="140" height="32" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="84" y="155" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">CAN / CAN-FD</text>
+<text x="166" y="155" font-size="15" fill="#17202a">Vector CANoe, my CAPL scripts</text>
+<path d="M84 166L84 176" fill="none" stroke="#4d5967" stroke-width="2"/>
+<rect x="14" y="176" width="140" height="32" fill="none" stroke="#8a96a3" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="84" y="197" font-size="15" fill="#17202a" font-weight="700" text-anchor="middle">ECUs</text>
+<text x="166" y="197" font-size="15" fill="#17202a">about 20 control units</text>
+<rect x="14" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="31.9" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="49.8" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="67.7" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="85.6" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="103.5" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="121.4" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="139.3" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="157.2" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="175.1" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="193" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="210.9" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="228.8" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="246.7" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="264.6" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="282.5" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="300.4" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="318.3" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="336.2" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="354.1" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="372" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="389.9" y="226" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="14" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="31.9" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="49.8" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="67.7" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="85.6" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="103.5" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="121.4" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="139.3" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="157.2" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="175.1" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="193" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="210.9" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="228.8" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="246.7" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="264.6" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="282.5" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="300.4" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="318.3" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="336.2" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="354.1" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="372" y="244" width="12" height="12" fill="#cfe2f6" stroke="#0b5cad" stroke-width="1.2"/>
+<path d="M1 276L419 276" fill="none" stroke="#e1e6eb" stroke-width="1.5"/>
+<text x="14" y="299" font-size="15" fill="#4d5967">1 square = 1 feature set, 20–30 properties each</text></svg>
